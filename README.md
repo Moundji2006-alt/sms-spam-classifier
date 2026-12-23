@@ -3,6 +3,8 @@
 A machine learning app that predicts whether a text message is spam.
 Built with Python, scikit-learn and Streamlit.
 
+![The app marking a message as spam](screenshot.png)
+
 ## Results
 
 Tested on 1,035 messages the model had not seen:
